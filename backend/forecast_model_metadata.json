@@ -1,0 +1,23 @@
+{
+  "model_type": "LinearRegression",
+  "target": "next_month_total_credit",
+  "features": [
+    "total_credits",
+    "total_debits",
+    "average_credit",
+    "average_debit",
+    "transaction_count",
+    "credit_count",
+    "debit_count",
+    "average_balance",
+    "month_end_balance",
+    "recurring_debit_amount",
+    "classification_current",
+    "classification_savings"
+  ],
+  "metrics": {
+    "MAE": 5904.423465955847,
+    "RMSE": 7963.782121055564,
+    "R2": 0.9559458469447392
+  }
+}
